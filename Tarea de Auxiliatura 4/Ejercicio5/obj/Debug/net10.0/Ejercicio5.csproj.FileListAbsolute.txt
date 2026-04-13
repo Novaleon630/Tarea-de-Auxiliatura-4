@@ -1,0 +1,14 @@
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\obj\Debug\net10.0\Ejercicio5.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\obj\Debug\net10.0\Ejercicio5.AssemblyInfoInputs.cache
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\obj\Debug\net10.0\Ejercicio5.AssemblyInfo.cs
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\obj\Debug\net10.0\Ejercicio5.csproj.CoreCompileInputs.cache
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\bin\Debug\net10.0\Ejercicio5.exe
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\bin\Debug\net10.0\Ejercicio5.deps.json
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\bin\Debug\net10.0\Ejercicio5.runtimeconfig.json
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\bin\Debug\net10.0\Ejercicio5.dll
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\bin\Debug\net10.0\Ejercicio5.pdb
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\obj\Debug\net10.0\Ejercicio5.dll
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\obj\Debug\net10.0\refint\Ejercicio5.dll
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\obj\Debug\net10.0\Ejercicio5.pdb
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\obj\Debug\net10.0\Ejercicio5.genruntimeconfig.cache
+D:\PRACTICA PROGRAMACION II 2026 FELIPEZ\Tarea de Auxiliatura 4\Ejercicio5\obj\Debug\net10.0\ref\Ejercicio5.dll
